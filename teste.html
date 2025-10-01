@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href="#">Home</a>
+            </li>
+            <li>
+                <a href="#">About Us</a>
+                <ul>
+                    <li>
+                        <a href="#">Team</a>
+                    </li>
+                    <li>
+                        <a href="#">History About us</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">Searvice</a>
+            </li>
+            <li>
+                <a href="#">Contact Us</a>
+            </li>
+            <li>
+                <button>login</button>
+            </li>
+        </ul>
+    </nav>
+    <h1>titulo</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minima, soluta repellendus non molestiae nulla eaque
+        eveniet in, ea voluptatem praesentium, voluptate et quibusdam iure facilis iste placeat unde hic omnis.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate saepe tenetur nostrum perspiciatis culpa
+        quibusdam magnam quia, quidem aliquam molestias nesciunt similique nihil quasi? Quia, illum iste! Sapiente,
+        suscipit quibusdam?</p>
+
+
+    <div id="modal">
+        <div>
+
+            <h2>
+                janela modal
+
+            </h2>
+            <p>
+                conteudo da janela modal
+
+            </p>
+            <p id = "btm-Modal">
+                abrir modal
+            </p>
+        </div>
+    </div>
+    <style>
+        * {
+            margin: 0;
+            padding: 0px;
+            list-style: none;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+        }
+
+        nav ul li ul {
+            display: none;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+            background-color: aliceblue;
+            position: absolute;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        nav ul li a:hover {
+            color: red;
+            transition: 1s;
+        }
+
+        div#modal {
+            width: 100vw;
+            height: 100vh;
+            position: absolute;
+            top: 0;
+            background-color: #00000048;
+            display: none;
+        }
+
+        div#modal div {
+            background-color: white;
+            padding: 25vh 25vw;
+        }
+    </style>
+    <script>
+        let btmModal = document.getElementById('btm-Modal');
+        let modal = document.getElementById('modal');
+        btmModal.addEventListener("click", function() {
+            console.log("clicou")
+            modal.style.display = "block"
+        });
+
+        modal.addEventListener("click", function() {
+            modal.style.display = "none"
+        });
+    </script>
+</body>
+
+</html>
